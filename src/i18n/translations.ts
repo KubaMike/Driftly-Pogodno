@@ -6,16 +6,16 @@ export const DEFAULT_LANG: Lang = 'pl';
 
 const translations = {
     site_name: {
-        pl: 'Driftly-Pogodno',
-        de: 'Driftly-Pogodno',
-        en: 'Driftly-Pogodno',
-        ua: 'Driftly-Pogodno'
+        pl: 'Driftly',
+        de: 'Driftly',
+        en: 'Driftly',
+        ua: 'Driftly'
     },
     intro: {
-        pl: 'Witamy na Driftly-Pogodno',
-        de: 'Willkommen bei Driftly-Pogodno',
-        en: 'Welcome to Driftly-Pogodno',
-        ua: 'Ласкаво просимо до Driftly-Pogodno'
+        pl: 'Witamy na Driftly',
+        de: 'Willkommen bei Driftly',
+        en: 'Welcome to Driftly',
+        ua: 'Ласкаво просимо до Driftly'
     },
     hero_alt: {
         pl: 'Pogodno — dzielnica Szczecina odtworzona z archiwalnych fotografii',

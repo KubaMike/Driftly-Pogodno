@@ -5,7 +5,7 @@ import { trails } from '../trails/registry';
 
 export function HomePage() {
     const { t, l } = useLanguage();
-    usePageTitle('Driftly-Pogodno');
+    usePageTitle('Driftly');
 
     return (
         <main className="wrap">
