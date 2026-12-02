@@ -199,7 +199,7 @@ main.wrap > .home-divider {
 /* Strona tytułowa */
 .home-card {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     width: 100%;
     max-width: 1400px;
     margin: auto;
@@ -219,13 +219,20 @@ main.wrap > .home-divider {
     display: flex;
     justify-content: center;
     align-items: center;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
     padding: 16px;
     transition: flex 0.5s ease-in-out, width 0.5s ease-in-out, height 0.5s ease-in-out;
 }
 
 .hero-img {
+    display: block;
     width: 100%;
     height: 100%;
+    max-width: 100%;
+    max-height: 100%;
     object-fit: cover;
     object-position: center;
     border-radius: 16px;
@@ -236,6 +243,7 @@ main.wrap > .home-divider {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    min-width: 0;
     padding: 24px;
     transition: flex 0.5s ease-in-out, width 0.5s ease-in-out, padding 0.5s ease-in-out;
     text-align: center;
